@@ -2,29 +2,19 @@
 A menu-driven Restaurant Management System developed using the C programming language.
 
 ## Features
-Customer registration and login
+Customer registration, login, and password change.
 
-Password change functionality
+Separate Fast Food and Desi Food menus.
 
-Separate Fast Food and Desi Food menus
+Food ordering with quantity selection.
 
-Food ordering and quantity selection
+Automatic billing and bulk discounts.
 
-Automatic bill calculation
+Multiple simulated payment options.
 
-Bulk discounts
-
-Multiple payment options (simulated)
-
-File handling to store customer and order records
-
-Admin panel to view stored records
+File handling for customer and order records, with an admin panel.
 
 ## Technologies Used
-C Programming
+C Programming (Functions and Structures)
 
-File Handling
-
-Functions
-
-Structures and Conditional Statements
+File Handling and Conditional Statements
